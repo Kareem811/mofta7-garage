@@ -1,0 +1,3290 @@
+{
+  "motorcycles": [
+    {
+      "id": "1",
+      "brand": "Bajaj",
+      "brandAr": "بجاج",
+      "model": "Platina 100",
+      "slug": "bajaj-platina-100",
+      "origin": "India",
+      "originAr": "الهند",
+      "category": "Commuter",
+      "categoryAr": "كوميوتر",
+      "year": 2025,
+      "price": 72000,
+      "currency": "EGP",
+      "rating": 4.4,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "value"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Bajaj_Platina_110_cc.jpg/960px-Bajaj_Platina_110_cc.jpg",
+      "colors": [
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        },
+        {
+          "name": "Blue",
+          "nameAr": "أزرق",
+          "hex": "#1d4ed8"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 102,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "8 hp @ 8000 rpm",
+        "torque": "8.5 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 0.9,
+        "startType": "Electric + Kick",
+        "brakesFront": "Drum",
+        "brakesRear": "Drum",
+        "topSpeed": 113,
+        "weight": 127,
+        "fuelConsumption": "52 km/L"
+      },
+      "description": {
+        "ar": "بجاج Platina 100 موتوسيكل اقتصادي للاستخدام اليومي بمحرك 102 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Bajaj Platina 100 is an economic daily commuter with a 102cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين"
+      ]
+    },
+    {
+      "id": "2",
+      "brand": "Bajaj",
+      "brandAr": "بجاج",
+      "model": "CT 125X",
+      "slug": "bajaj-ct-125x",
+      "origin": "India",
+      "originAr": "الهند",
+      "category": "Commuter",
+      "categoryAr": "كوميوتر",
+      "year": 2025,
+      "price": 79000,
+      "currency": "EGP",
+      "rating": 4.3,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "value"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Bajaj_Platina_110_cc.jpg/960px-Bajaj_Platina_110_cc.jpg",
+      "colors": [
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 125,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "10 hp @ 8000 rpm",
+        "torque": "10.4 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1,
+        "startType": "Electric + Kick",
+        "brakesFront": "Drum",
+        "brakesRear": "Drum",
+        "topSpeed": 119,
+        "weight": 133,
+        "fuelConsumption": "51 km/L"
+      },
+      "description": {
+        "ar": "بجاج CT 125X موتوسيكل اقتصادي للاستخدام اليومي بمحرك 125 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Bajaj CT 125X is an economic daily commuter with a 125cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين"
+      ]
+    },
+    {
+      "id": "3",
+      "brand": "Bajaj",
+      "brandAr": "بجاج",
+      "model": "Boxer 150",
+      "slug": "bajaj-boxer-150",
+      "origin": "India",
+      "originAr": "الهند",
+      "category": "Street",
+      "categoryAr": "ستريت",
+      "year": 2025,
+      "price": 84000,
+      "currency": "EGP",
+      "rating": 4.5,
+      "inStock": true,
+      "featured": true,
+      "badges": [
+        "bestseller"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Bajaj_Boxer_BM_150.jpg/960px-Bajaj_Boxer_BM_150.jpg",
+      "colors": [
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        },
+        {
+          "name": "Blue",
+          "nameAr": "أزرق",
+          "hex": "#1d4ed8"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 150,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "12 hp @ 8000 rpm",
+        "torque": "12.5 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.2,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 126,
+        "weight": 138,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "بجاج Boxer 150 موتوسيكل ستريت عملي بمحرك 150 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Bajaj Boxer 150 is a practical street bike with a 150cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين"
+      ]
+    },
+    {
+      "id": "4",
+      "brand": "Bajaj",
+      "brandAr": "بجاج",
+      "model": "Boxer BM150X",
+      "slug": "bajaj-boxer-bm150x",
+      "origin": "India",
+      "originAr": "الهند",
+      "category": "Street",
+      "categoryAr": "ستريت",
+      "year": 2025,
+      "price": 92000,
+      "oldPrice": 98000,
+      "currency": "EGP",
+      "rating": 4.6,
+      "inStock": true,
+      "featured": true,
+      "badges": [
+        "bestseller"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Bajaj_Platina_110_cc.jpg/960px-Bajaj_Platina_110_cc.jpg",
+      "colors": [
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        },
+        {
+          "name": "Blue",
+          "nameAr": "أزرق",
+          "hex": "#1d4ed8"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 150,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "12 hp @ 8000 rpm",
+        "torque": "12.5 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.2,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 126,
+        "weight": 138,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "بجاج Boxer BM150X موتوسيكل ستريت عملي بمحرك 150 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Bajaj Boxer BM150X is a practical street bike with a 150cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين"
+      ]
+    },
+    {
+      "id": "5",
+      "brand": "Bajaj",
+      "brandAr": "بجاج",
+      "model": "Pulsar 180",
+      "slug": "bajaj-pulsar-180",
+      "origin": "India",
+      "originAr": "الهند",
+      "category": "Naked Sport",
+      "categoryAr": "سبور نيكد",
+      "year": 2024,
+      "price": 138000,
+      "currency": "EGP",
+      "rating": 4.6,
+      "inStock": true,
+      "featured": false,
+      "badges": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Vysakh%27s_pulsar_180_accident.jpg/960px-Vysakh%27s_pulsar_180_accident.jpg",
+      "colors": [
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 178,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "14 hp @ 8000 rpm",
+        "torque": "14.8 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.4,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 133,
+        "weight": 144,
+        "fuelConsumption": "47 km/L"
+      },
+      "description": {
+        "ar": "بجاج Pulsar 180 موتوسيكل سبور نيكد بتصميم رياضي بمحرك 178 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Bajaj Pulsar 180 is a sporty naked bike with a 178cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "تصميم رياضي"
+      ]
+    },
+    {
+      "id": "6",
+      "brand": "Bajaj",
+      "brandAr": "بجاج",
+      "model": "Pulsar N160",
+      "slug": "bajaj-pulsar-n160",
+      "origin": "India",
+      "originAr": "الهند",
+      "category": "Naked Sport",
+      "categoryAr": "سبور نيكد",
+      "year": 2025,
+      "price": 156000,
+      "currency": "EGP",
+      "rating": 4.7,
+      "inStock": true,
+      "featured": true,
+      "badges": [
+        "new"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Bajaj_Platina_110_cc.jpg/960px-Bajaj_Platina_110_cc.jpg",
+      "colors": [
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "Matte Black",
+          "nameAr": "أسود مطفي",
+          "hex": "#1f2937"
+        },
+        {
+          "name": "Grey",
+          "nameAr": "رمادي",
+          "hex": "#6b7280"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 164,
+        "engineType": "Single Cylinder, 2-Valve, Oil Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Oil",
+        "coolingAr": "تبريد بالزيت",
+        "power": "16 hp @ 8000 rpm",
+        "torque": "13.6 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.3,
+        "startType": "Electric",
+        "brakesFront": "Disc (ABS)",
+        "brakesRear": "Drum",
+        "topSpeed": 129,
+        "weight": 141,
+        "fuelConsumption": "48 km/L"
+      },
+      "description": {
+        "ar": "بجاج Pulsar N160 موتوسيكل سبور نيكد بتصميم رياضي بمحرك 164 سي سي وتبريد بالزيت وفرامل ABS. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Bajaj Pulsar N160 is a sporty naked bike with a 164cc oil-cooled engine and ABS. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "فرامل ABS",
+        "موفر في البنزين",
+        "تصميم رياضي"
+      ]
+    },
+    {
+      "id": "7",
+      "brand": "Bajaj",
+      "brandAr": "بجاج",
+      "model": "Pulsar NS200",
+      "slug": "bajaj-pulsar-ns200",
+      "origin": "India",
+      "originAr": "الهند",
+      "category": "Naked Sport",
+      "categoryAr": "سبور نيكد",
+      "year": 2025,
+      "price": 192000,
+      "currency": "EGP",
+      "rating": 4.8,
+      "inStock": true,
+      "featured": false,
+      "badges": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Bajaj_Pulsar_200_NS.jpg/960px-Bajaj_Pulsar_200_NS.jpg",
+      "colors": [
+        {
+          "name": "Blue",
+          "nameAr": "أزرق",
+          "hex": "#1d4ed8"
+        },
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 199,
+        "engineType": "Single Cylinder, 4-Valve, Liquid Cooled",
+        "cylinders": 1,
+        "valves": 4,
+        "cooling": "Liquid",
+        "coolingAr": "تبريد مائي",
+        "power": "23 hp @ 9000 rpm",
+        "torque": "17.9 Nm @ 7000 rpm",
+        "transmission": "6-Speed Manual",
+        "fuelTank": 13,
+        "oilCapacity": 1.5,
+        "startType": "Electric",
+        "brakesFront": "Disc (ABS)",
+        "brakesRear": "Drum",
+        "topSpeed": 139,
+        "weight": 149,
+        "fuelConsumption": "46 km/L"
+      },
+      "description": {
+        "ar": "بجاج Pulsar NS200 موتوسيكل سبور نيكد بتصميم رياضي بمحرك 199 سي سي وتبريد مائي وفرامل ABS. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Bajaj Pulsar NS200 is a sporty naked bike with a 199cc liquid-cooled engine and ABS. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "تبريد مائي",
+        "فرامل ABS",
+        "موفر في البنزين"
+      ]
+    },
+    {
+      "id": "8",
+      "brand": "Bajaj",
+      "brandAr": "بجاج",
+      "model": "Pulsar N250",
+      "slug": "bajaj-pulsar-n250",
+      "origin": "India",
+      "originAr": "الهند",
+      "category": "Naked Sport",
+      "categoryAr": "سبور نيكد",
+      "year": 2025,
+      "price": 215000,
+      "currency": "EGP",
+      "rating": 4.7,
+      "inStock": true,
+      "featured": false,
+      "badges": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Bajaj_Platina_110_cc.jpg/960px-Bajaj_Platina_110_cc.jpg",
+      "colors": [
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 249,
+        "engineType": "Single Cylinder, 2-Valve, Oil Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Oil",
+        "coolingAr": "تبريد بالزيت",
+        "power": "24 hp @ 8000 rpm",
+        "torque": "20.7 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 13,
+        "oilCapacity": 1.9,
+        "startType": "Electric",
+        "brakesFront": "Disc (ABS)",
+        "brakesRear": "Drum",
+        "topSpeed": 152,
+        "weight": 160,
+        "fuelConsumption": "43 km/L"
+      },
+      "description": {
+        "ar": "بجاج Pulsar N250 موتوسيكل سبور نيكد بتصميم رياضي بمحرك 249 سي سي وتبريد بالزيت وفرامل ABS. أداء قوي وثبات عالي على الطريق.",
+        "en": "The Bajaj Pulsar N250 is a sporty naked bike with a 249cc oil-cooled engine and ABS. Strong performance and great stability on the road."
+      },
+      "highlights": [
+        "فرامل ABS",
+        "تصميم رياضي"
+      ]
+    },
+    {
+      "id": "9",
+      "brand": "Bajaj",
+      "brandAr": "بجاج",
+      "model": "Avenger Cruise 220",
+      "slug": "bajaj-avenger-cruise-220",
+      "origin": "India",
+      "originAr": "الهند",
+      "category": "Cruiser",
+      "categoryAr": "كروزر",
+      "year": 2024,
+      "price": 198000,
+      "currency": "EGP",
+      "rating": 4.5,
+      "inStock": true,
+      "featured": false,
+      "badges": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Bajaj_Platina_110_cc.jpg/960px-Bajaj_Platina_110_cc.jpg",
+      "colors": [
+        {
+          "name": "Matte Black",
+          "nameAr": "أسود مطفي",
+          "hex": "#1f2937"
+        },
+        {
+          "name": "Wine Red",
+          "nameAr": "نبيتي",
+          "hex": "#7f1d1d"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 220,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "17 hp @ 8000 rpm",
+        "torque": "18.3 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 16,
+        "oilCapacity": 1.7,
+        "startType": "Electric",
+        "brakesFront": "Disc (ABS)",
+        "brakesRear": "Drum",
+        "topSpeed": 144,
+        "weight": 165,
+        "fuelConsumption": "45 km/L"
+      },
+      "description": {
+        "ar": "بجاج Avenger Cruise 220 موتوسيكل كروزر بإطلالة فخمة بمحرك 220 سي سي وتبريد هوائي وفرامل ABS. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Bajaj Avenger Cruise 220 is a stylish cruiser with a 220cc air-cooled engine and ABS. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "فرامل ABS",
+        "موفر في البنزين",
+        "تصميم كروزر فخم"
+      ]
+    },
+    {
+      "id": "10",
+      "brand": "Bajaj",
+      "brandAr": "بجاج",
+      "model": "Dominar 250",
+      "slug": "bajaj-dominar-250",
+      "origin": "India",
+      "originAr": "الهند",
+      "category": "Touring",
+      "categoryAr": "تورينج",
+      "year": 2025,
+      "price": 245000,
+      "currency": "EGP",
+      "rating": 4.7,
+      "inStock": false,
+      "featured": false,
+      "badges": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Bajaj_Platina_110_cc.jpg/960px-Bajaj_Platina_110_cc.jpg",
+      "colors": [
+        {
+          "name": "Green",
+          "nameAr": "أخضر",
+          "hex": "#15803d"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 248,
+        "engineType": "Single Cylinder, 4-Valve, Liquid Cooled",
+        "cylinders": 1,
+        "valves": 4,
+        "cooling": "Liquid",
+        "coolingAr": "تبريد مائي",
+        "power": "29 hp @ 9000 rpm",
+        "torque": "22.3 Nm @ 7000 rpm",
+        "transmission": "6-Speed Manual",
+        "fuelTank": 13,
+        "oilCapacity": 1.9,
+        "startType": "Electric",
+        "brakesFront": "Disc (ABS)",
+        "brakesRear": "Disc",
+        "topSpeed": 152,
+        "weight": 160,
+        "fuelConsumption": "43 km/L"
+      },
+      "description": {
+        "ar": "بجاج Dominar 250 موتوسيكل تورينج للرحلات الطويلة بمحرك 248 سي سي وتبريد مائي وفرامل ABS. أداء قوي وثبات عالي على الطريق.",
+        "en": "The Bajaj Dominar 250 is a touring bike built for long trips with a 248cc liquid-cooled engine and ABS. Strong performance and great stability on the road."
+      },
+      "highlights": [
+        "تبريد مائي",
+        "فرامل ABS",
+        "جودة عالية"
+      ]
+    },
+    {
+      "id": "11",
+      "brand": "Bajaj",
+      "brandAr": "بجاج",
+      "model": "Dominar 400",
+      "slug": "bajaj-dominar-400",
+      "origin": "India",
+      "originAr": "الهند",
+      "category": "Touring",
+      "categoryAr": "تورينج",
+      "year": 2024,
+      "price": 365000,
+      "currency": "EGP",
+      "rating": 4.8,
+      "inStock": true,
+      "featured": false,
+      "badges": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Dominar_400.jpg/960px-Dominar_400.jpg",
+      "colors": [
+        {
+          "name": "Green",
+          "nameAr": "أخضر",
+          "hex": "#15803d"
+        },
+        {
+          "name": "Matte Black",
+          "nameAr": "أسود مطفي",
+          "hex": "#1f2937"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 373,
+        "engineType": "Single Cylinder, 4-Valve, Liquid Cooled",
+        "cylinders": 1,
+        "valves": 4,
+        "cooling": "Liquid",
+        "coolingAr": "تبريد مائي",
+        "power": "43 hp @ 9000 rpm",
+        "torque": "33.6 Nm @ 7000 rpm",
+        "transmission": "6-Speed Manual",
+        "fuelTank": 13,
+        "oilCapacity": 1.9,
+        "startType": "Electric",
+        "brakesFront": "Disc (ABS)",
+        "brakesRear": "Disc",
+        "topSpeed": 165,
+        "weight": 187,
+        "fuelConsumption": "36 km/L"
+      },
+      "description": {
+        "ar": "بجاج Dominar 400 موتوسيكل تورينج للرحلات الطويلة بمحرك 373 سي سي وتبريد مائي وفرامل ABS. أداء قوي وثبات عالي على الطريق.",
+        "en": "The Bajaj Dominar 400 is a touring bike built for long trips with a 373cc liquid-cooled engine and ABS. Strong performance and great stability on the road."
+      },
+      "highlights": [
+        "تبريد مائي",
+        "فرامل ABS",
+        "جودة عالية"
+      ]
+    },
+    {
+      "id": "12",
+      "brand": "Benelli",
+      "brandAr": "بينيلي",
+      "model": "VLM 200",
+      "slug": "benelli-vlm-200",
+      "origin": "Italy",
+      "originAr": "إيطاليا",
+      "category": "Cruiser",
+      "categoryAr": "كروزر",
+      "year": 2025,
+      "price": 112000,
+      "currency": "EGP",
+      "rating": 4.3,
+      "inStock": true,
+      "featured": true,
+      "badges": [
+        "new"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Benelli_304_Cassington.jpg/960px-Benelli_304_Cassington.jpg",
+      "colors": [
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        },
+        {
+          "name": "Wine Red",
+          "nameAr": "نبيتي",
+          "hex": "#7f1d1d"
+        },
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 200,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "16 hp @ 8000 rpm",
+        "torque": "16.6 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 16,
+        "oilCapacity": 1.5,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 139,
+        "weight": 161,
+        "fuelConsumption": "46 km/L"
+      },
+      "description": {
+        "ar": "بينيلي VLM 200 موتوسيكل كروزر بإطلالة فخمة بمحرك 200 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Benelli VLM 200 is a stylish cruiser with a 200cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "تصميم كروزر فخم"
+      ]
+    },
+    {
+      "id": "13",
+      "brand": "Benelli",
+      "brandAr": "بينيلي",
+      "model": "VLR 200",
+      "slug": "benelli-vlr-200",
+      "origin": "Italy",
+      "originAr": "إيطاليا",
+      "category": "Cruiser",
+      "categoryAr": "كروزر",
+      "year": 2025,
+      "price": 119000,
+      "currency": "EGP",
+      "rating": 4.3,
+      "inStock": true,
+      "featured": false,
+      "badges": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Benelli_304_Cassington.jpg/960px-Benelli_304_Cassington.jpg",
+      "colors": [
+        {
+          "name": "Matte Black",
+          "nameAr": "أسود مطفي",
+          "hex": "#1f2937"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 200,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "16 hp @ 8000 rpm",
+        "torque": "16.6 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 16,
+        "oilCapacity": 1.5,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 139,
+        "weight": 161,
+        "fuelConsumption": "46 km/L"
+      },
+      "description": {
+        "ar": "بينيلي VLR 200 موتوسيكل كروزر بإطلالة فخمة بمحرك 200 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Benelli VLR 200 is a stylish cruiser with a 200cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "تصميم كروزر فخم"
+      ]
+    },
+    {
+      "id": "14",
+      "brand": "Benelli",
+      "brandAr": "بينيلي",
+      "model": "TNT 150",
+      "slug": "benelli-tnt-150",
+      "origin": "Italy",
+      "originAr": "إيطاليا",
+      "category": "Naked Sport",
+      "categoryAr": "سبور نيكد",
+      "year": 2025,
+      "price": 168000,
+      "currency": "EGP",
+      "rating": 4.5,
+      "inStock": true,
+      "featured": true,
+      "badges": [
+        "premium"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Benelli_304_Cassington.jpg/960px-Benelli_304_Cassington.jpg",
+      "colors": [
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "White",
+          "nameAr": "أبيض",
+          "hex": "#e5e7eb"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 150,
+        "engineType": "Single Cylinder, 4-Valve, Liquid Cooled",
+        "cylinders": 1,
+        "valves": 4,
+        "cooling": "Liquid",
+        "coolingAr": "تبريد مائي",
+        "power": "17 hp @ 9000 rpm",
+        "torque": "13.5 Nm @ 7000 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.2,
+        "startType": "Electric",
+        "brakesFront": "Disc (ABS)",
+        "brakesRear": "Drum",
+        "topSpeed": 126,
+        "weight": 138,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "بينيلي TNT 150 موتوسيكل سبور نيكد بتصميم رياضي بمحرك 150 سي سي وتبريد مائي وفرامل ABS. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Benelli TNT 150 is a sporty naked bike with a 150cc liquid-cooled engine and ABS. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "تبريد مائي",
+        "فرامل ABS",
+        "موفر في البنزين"
+      ]
+    },
+    {
+      "id": "15",
+      "brand": "Benelli",
+      "brandAr": "بينيلي",
+      "model": "TNT 25N",
+      "slug": "benelli-tnt-25n",
+      "origin": "Italy",
+      "originAr": "إيطاليا",
+      "category": "Naked Sport",
+      "categoryAr": "سبور نيكد",
+      "year": 2024,
+      "price": 258000,
+      "currency": "EGP",
+      "rating": 4.5,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "premium"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Benelli_304_Cassington.jpg/960px-Benelli_304_Cassington.jpg",
+      "colors": [
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "White",
+          "nameAr": "أبيض",
+          "hex": "#e5e7eb"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 249,
+        "engineType": "Single Cylinder, 4-Valve, Liquid Cooled",
+        "cylinders": 1,
+        "valves": 4,
+        "cooling": "Liquid",
+        "coolingAr": "تبريد مائي",
+        "power": "29 hp @ 9000 rpm",
+        "torque": "22.4 Nm @ 7000 rpm",
+        "transmission": "6-Speed Manual",
+        "fuelTank": 13,
+        "oilCapacity": 1.9,
+        "startType": "Electric",
+        "brakesFront": "Disc (ABS)",
+        "brakesRear": "Drum",
+        "topSpeed": 152,
+        "weight": 160,
+        "fuelConsumption": "43 km/L"
+      },
+      "description": {
+        "ar": "بينيلي TNT 25N موتوسيكل سبور نيكد بتصميم رياضي بمحرك 249 سي سي وتبريد مائي وفرامل ABS. أداء قوي وثبات عالي على الطريق.",
+        "en": "The Benelli TNT 25N is a sporty naked bike with a 249cc liquid-cooled engine and ABS. Strong performance and great stability on the road."
+      },
+      "highlights": [
+        "تبريد مائي",
+        "فرامل ABS",
+        "تصميم رياضي"
+      ]
+    },
+    {
+      "id": "16",
+      "brand": "Benelli",
+      "brandAr": "بينيلي",
+      "model": "Leoncino 250",
+      "slug": "benelli-leoncino-250",
+      "origin": "Italy",
+      "originAr": "إيطاليا",
+      "category": "Scrambler",
+      "categoryAr": "سكرامبلر",
+      "year": 2024,
+      "price": 282000,
+      "currency": "EGP",
+      "rating": 4.6,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "premium"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Leoncino.png",
+      "colors": [
+        {
+          "name": "Green",
+          "nameAr": "أخضر",
+          "hex": "#15803d"
+        },
+        {
+          "name": "Grey",
+          "nameAr": "رمادي",
+          "hex": "#6b7280"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 249,
+        "engineType": "Single Cylinder, 4-Valve, Liquid Cooled",
+        "cylinders": 1,
+        "valves": 4,
+        "cooling": "Liquid",
+        "coolingAr": "تبريد مائي",
+        "power": "29 hp @ 9000 rpm",
+        "torque": "22.4 Nm @ 7000 rpm",
+        "transmission": "6-Speed Manual",
+        "fuelTank": 13,
+        "oilCapacity": 1.9,
+        "startType": "Electric",
+        "brakesFront": "Disc (ABS)",
+        "brakesRear": "Disc",
+        "topSpeed": 152,
+        "weight": 160,
+        "fuelConsumption": "43 km/L"
+      },
+      "description": {
+        "ar": "بينيلي Leoncino 250 موتوسيكل سكرامبلر عصري بمحرك 249 سي سي وتبريد مائي وفرامل ABS. أداء قوي وثبات عالي على الطريق.",
+        "en": "The Benelli Leoncino 250 is a modern scrambler with a 249cc liquid-cooled engine and ABS. Strong performance and great stability on the road."
+      },
+      "highlights": [
+        "تبريد مائي",
+        "فرامل ABS",
+        "جودة عالية"
+      ]
+    },
+    {
+      "id": "17",
+      "brand": "Benelli",
+      "brandAr": "بينيلي",
+      "model": "TNT 302S",
+      "slug": "benelli-tnt-302s",
+      "origin": "Italy",
+      "originAr": "إيطاليا",
+      "category": "Naked Sport",
+      "categoryAr": "سبور نيكد",
+      "year": 2024,
+      "price": 435000,
+      "currency": "EGP",
+      "rating": 4.7,
+      "inStock": false,
+      "featured": false,
+      "badges": [
+        "premium"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Benelli_304_Cassington.jpg/960px-Benelli_304_Cassington.jpg",
+      "colors": [
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "White",
+          "nameAr": "أبيض",
+          "hex": "#e5e7eb"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 300,
+        "engineType": "Twin Cylinder, 4-Valve, Liquid Cooled",
+        "cylinders": 2,
+        "valves": 4,
+        "cooling": "Liquid",
+        "coolingAr": "تبريد مائي",
+        "power": "37 hp @ 9000 rpm",
+        "torque": "27 Nm @ 7000 rpm",
+        "transmission": "6-Speed Manual",
+        "fuelTank": 13,
+        "oilCapacity": 1.9,
+        "startType": "Electric",
+        "brakesFront": "Disc (ABS)",
+        "brakesRear": "Disc",
+        "topSpeed": 165,
+        "weight": 171,
+        "fuelConsumption": "40 km/L"
+      },
+      "description": {
+        "ar": "بينيلي TNT 302S موتوسيكل سبور نيكد بتصميم رياضي بمحرك 300 سي سي وتبريد مائي وفرامل ABS. أداء قوي وثبات عالي على الطريق.",
+        "en": "The Benelli TNT 302S is a sporty naked bike with a 300cc liquid-cooled engine and ABS. Strong performance and great stability on the road."
+      },
+      "highlights": [
+        "تبريد مائي",
+        "فرامل ABS",
+        "تصميم رياضي"
+      ]
+    },
+    {
+      "id": "18",
+      "brand": "Benelli",
+      "brandAr": "بينيلي",
+      "model": "Imperiale 400",
+      "slug": "benelli-imperiale-400",
+      "origin": "Italy",
+      "originAr": "إيطاليا",
+      "category": "Cruiser",
+      "categoryAr": "كروزر",
+      "year": 2024,
+      "price": 360000,
+      "currency": "EGP",
+      "rating": 4.5,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "premium"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Motorcycle_Benelli_Imperiale_400_Tetin_Czech_Republic_2020.jpg/960px-Motorcycle_Benelli_Imperiale_400_Tetin_Czech_Republic_2020.jpg",
+      "colors": [
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        },
+        {
+          "name": "Silver",
+          "nameAr": "فضي",
+          "hex": "#9ca3af"
+        },
+        {
+          "name": "Green",
+          "nameAr": "أخضر",
+          "hex": "#15803d"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 374,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "29 hp @ 8000 rpm",
+        "torque": "31 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 16,
+        "oilCapacity": 1.9,
+        "startType": "Electric",
+        "brakesFront": "Disc (ABS)",
+        "brakesRear": "Disc",
+        "topSpeed": 165,
+        "weight": 199,
+        "fuelConsumption": "36 km/L"
+      },
+      "description": {
+        "ar": "بينيلي Imperiale 400 موتوسيكل كروزر بإطلالة فخمة بمحرك 374 سي سي وتبريد هوائي وفرامل ABS. أداء قوي وثبات عالي على الطريق.",
+        "en": "The Benelli Imperiale 400 is a stylish cruiser with a 374cc air-cooled engine and ABS. Strong performance and great stability on the road."
+      },
+      "highlights": [
+        "فرامل ABS",
+        "تصميم كروزر فخم",
+        "جودة عالية"
+      ]
+    },
+    {
+      "id": "19",
+      "brand": "Keeway",
+      "brandAr": "كيوي",
+      "model": "RKS 150",
+      "slug": "keeway-rks-150",
+      "origin": "China",
+      "originAr": "الصين",
+      "category": "Street",
+      "categoryAr": "ستريت",
+      "year": 2025,
+      "price": 96000,
+      "currency": "EGP",
+      "rating": 4.3,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "value"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Keeway_TX_450R.jpg/960px-Keeway_TX_450R.jpg",
+      "colors": [
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "Blue",
+          "nameAr": "أزرق",
+          "hex": "#1d4ed8"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 149,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "12 hp @ 8000 rpm",
+        "torque": "12.4 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.1,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 125,
+        "weight": 138,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "كيوي RKS 150 موتوسيكل ستريت عملي بمحرك 149 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Keeway RKS 150 is a practical street bike with a 149cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين"
+      ]
+    },
+    {
+      "id": "20",
+      "brand": "Keeway",
+      "brandAr": "كيوي",
+      "model": "RKV 150",
+      "slug": "keeway-rkv-150",
+      "origin": "China",
+      "originAr": "الصين",
+      "category": "Naked Sport",
+      "categoryAr": "سبور نيكد",
+      "year": 2025,
+      "price": 108000,
+      "currency": "EGP",
+      "rating": 4.3,
+      "inStock": true,
+      "featured": false,
+      "badges": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Keeway_TX_450R.jpg/960px-Keeway_TX_450R.jpg",
+      "colors": [
+        {
+          "name": "Orange",
+          "nameAr": "برتقالي",
+          "hex": "#ea580c"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 149,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "12 hp @ 8000 rpm",
+        "torque": "12.4 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.1,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 125,
+        "weight": 138,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "كيوي RKV 150 موتوسيكل سبور نيكد بتصميم رياضي بمحرك 149 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Keeway RKV 150 is a sporty naked bike with a 149cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "تصميم رياضي"
+      ]
+    },
+    {
+      "id": "21",
+      "brand": "Keeway",
+      "brandAr": "كيوي",
+      "model": "Superlight 200",
+      "slug": "keeway-superlight-200",
+      "origin": "China",
+      "originAr": "الصين",
+      "category": "Cruiser",
+      "categoryAr": "كروزر",
+      "year": 2024,
+      "price": 138000,
+      "currency": "EGP",
+      "rating": 4.2,
+      "inStock": true,
+      "featured": false,
+      "badges": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Keeway_Superlight_200_Cruiser_Motorcycles_in_Bangkok_Thailand.jpg/960px-Keeway_Superlight_200_Cruiser_Motorcycles_in_Bangkok_Thailand.jpg",
+      "colors": [
+        {
+          "name": "Matte Black",
+          "nameAr": "أسود مطفي",
+          "hex": "#1f2937"
+        },
+        {
+          "name": "Wine Red",
+          "nameAr": "نبيتي",
+          "hex": "#7f1d1d"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 197,
+        "engineType": "Twin Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 2,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "17 hp @ 8000 rpm",
+        "torque": "16.4 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 14,
+        "oilCapacity": 1.5,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 138,
+        "weight": 160,
+        "fuelConsumption": "46 km/L"
+      },
+      "description": {
+        "ar": "كيوي Superlight 200 موتوسيكل كروزر بإطلالة فخمة بمحرك 197 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Keeway Superlight 200 is a stylish cruiser with a 197cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "تصميم كروزر فخم"
+      ]
+    },
+    {
+      "id": "22",
+      "brand": "Keeway",
+      "brandAr": "كيوي",
+      "model": "K-Light 202",
+      "slug": "keeway-k-light-202",
+      "origin": "China",
+      "originAr": "الصين",
+      "category": "Cruiser",
+      "categoryAr": "كروزر",
+      "year": 2024,
+      "price": 132000,
+      "currency": "EGP",
+      "rating": 4.2,
+      "inStock": true,
+      "featured": false,
+      "badges": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Keeway_TX_450R.jpg/960px-Keeway_TX_450R.jpg",
+      "colors": [
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        },
+        {
+          "name": "Wine Red",
+          "nameAr": "نبيتي",
+          "hex": "#7f1d1d"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 202,
+        "engineType": "Twin Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 2,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "17 hp @ 8000 rpm",
+        "torque": "16.8 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 16,
+        "oilCapacity": 1.6,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 140,
+        "weight": 161,
+        "fuelConsumption": "46 km/L"
+      },
+      "description": {
+        "ar": "كيوي K-Light 202 موتوسيكل كروزر بإطلالة فخمة بمحرك 202 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Keeway K-Light 202 is a stylish cruiser with a 202cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "تصميم كروزر فخم"
+      ]
+    },
+    {
+      "id": "23",
+      "brand": "SYM",
+      "brandAr": "إس واي إم",
+      "model": "NH-X 125",
+      "slug": "sym-nh-x-125",
+      "origin": "Taiwan",
+      "originAr": "تايوان",
+      "category": "Street",
+      "categoryAr": "ستريت",
+      "year": 2025,
+      "price": 82000,
+      "currency": "EGP",
+      "rating": 4.3,
+      "inStock": true,
+      "featured": false,
+      "badges": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/SYM_NH-X_125.jpg/960px-SYM_NH-X_125.jpg",
+      "colors": [
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        },
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 125,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "10 hp @ 8000 rpm",
+        "torque": "10.4 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 119,
+        "weight": 133,
+        "fuelConsumption": "51 km/L"
+      },
+      "description": {
+        "ar": "إس واي إم NH-X 125 موتوسيكل ستريت عملي بمحرك 125 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The SYM NH-X 125 is a practical street bike with a 125cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين"
+      ]
+    },
+    {
+      "id": "24",
+      "brand": "SYM",
+      "brandAr": "إس واي إم",
+      "model": "Jet 14 125",
+      "slug": "sym-jet-14-125",
+      "origin": "Taiwan",
+      "originAr": "تايوان",
+      "category": "Scooter",
+      "categoryAr": "سكوتر",
+      "year": 2025,
+      "price": 90000,
+      "currency": "EGP",
+      "rating": 4.5,
+      "inStock": true,
+      "featured": true,
+      "badges": [
+        "new"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/SYM_Jet_14_Evo_125_2025.jpg/960px-SYM_Jet_14_Evo_125_2025.jpg",
+      "colors": [
+        {
+          "name": "White",
+          "nameAr": "أبيض",
+          "hex": "#e5e7eb"
+        },
+        {
+          "name": "Matte Black",
+          "nameAr": "أسود مطفي",
+          "hex": "#1f2937"
+        },
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 125,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "9 hp @ 7500 rpm",
+        "torque": "10.4 Nm @ 5500 rpm",
+        "transmission": "Automatic (CVT)",
+        "fuelTank": 5.5,
+        "oilCapacity": 1,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 119,
+        "weight": 133,
+        "fuelConsumption": "51 km/L"
+      },
+      "description": {
+        "ar": "إس واي إم Jet 14 125 سكوتر أوتوماتيك مريح وعملي بمحرك 125 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The SYM Jet 14 125 is a comfortable automatic scooter with a 125cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "أوتوماتيك بالكامل"
+      ]
+    },
+    {
+      "id": "25",
+      "brand": "SYM",
+      "brandAr": "إس واي إم",
+      "model": "Fiddle 150",
+      "slug": "sym-fiddle-150",
+      "origin": "Taiwan",
+      "originAr": "تايوان",
+      "category": "Scooter",
+      "categoryAr": "سكوتر",
+      "year": 2024,
+      "price": 99000,
+      "currency": "EGP",
+      "rating": 4.4,
+      "inStock": true,
+      "featured": false,
+      "badges": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/SYM_Magic_125_SR.jpg/960px-SYM_Magic_125_SR.jpg",
+      "colors": [
+        {
+          "name": "Beige",
+          "nameAr": "بيج",
+          "hex": "#d6c7a1"
+        },
+        {
+          "name": "White",
+          "nameAr": "أبيض",
+          "hex": "#e5e7eb"
+        },
+        {
+          "name": "Blue",
+          "nameAr": "أزرق",
+          "hex": "#1d4ed8"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 150,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "11 hp @ 7500 rpm",
+        "torque": "12.5 Nm @ 5500 rpm",
+        "transmission": "Automatic (CVT)",
+        "fuelTank": 5.5,
+        "oilCapacity": 1.2,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 126,
+        "weight": 138,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "إس واي إم Fiddle 150 سكوتر أوتوماتيك مريح وعملي بمحرك 150 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The SYM Fiddle 150 is a comfortable automatic scooter with a 150cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "أوتوماتيك بالكامل"
+      ]
+    },
+    {
+      "id": "26",
+      "brand": "SYM",
+      "brandAr": "إس واي إم",
+      "model": "Galaxy 200",
+      "slug": "sym-galaxy-200",
+      "origin": "Taiwan",
+      "originAr": "تايوان",
+      "category": "Street",
+      "categoryAr": "ستريت",
+      "year": 2024,
+      "price": 118000,
+      "currency": "EGP",
+      "rating": 4.4,
+      "inStock": true,
+      "featured": false,
+      "badges": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/SYM_Magic_125_SR.jpg/960px-SYM_Magic_125_SR.jpg",
+      "colors": [
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        },
+        {
+          "name": "Silver",
+          "nameAr": "فضي",
+          "hex": "#9ca3af"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 196,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "15 hp @ 8000 rpm",
+        "torque": "16.3 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 13,
+        "oilCapacity": 1.5,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 138,
+        "weight": 148,
+        "fuelConsumption": "46 km/L"
+      },
+      "description": {
+        "ar": "إس واي إم Galaxy 200 موتوسيكل ستريت عملي بمحرك 196 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The SYM Galaxy 200 is a practical street bike with a 196cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين"
+      ]
+    },
+    {
+      "id": "27",
+      "brand": "Haojin",
+      "brandAr": "هوجن",
+      "model": "HJ150-12",
+      "slug": "haojin-hj150-12",
+      "origin": "China",
+      "originAr": "الصين",
+      "category": "Street",
+      "categoryAr": "ستريت",
+      "year": 2025,
+      "price": 63000,
+      "oldPrice": 69000,
+      "currency": "EGP",
+      "rating": 4.1,
+      "inStock": true,
+      "featured": true,
+      "badges": [
+        "value",
+        "bestseller"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Haojin_KM_125_2008_%288988028285%29.jpg/960px-Haojin_KM_125_2008_%288988028285%29.jpg",
+      "colors": [
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        },
+        {
+          "name": "Green",
+          "nameAr": "أخضر",
+          "hex": "#15803d"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 150,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "12 hp @ 8000 rpm",
+        "torque": "12.5 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.2,
+        "startType": "Electric + Kick",
+        "brakesFront": "Drum",
+        "brakesRear": "Drum",
+        "topSpeed": 126,
+        "weight": 138,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "هوجن HJ150-12 موتوسيكل ستريت عملي بمحرك 150 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Haojin HJ150-12 is a practical street bike with a 150cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "قطع غيار متوفرة ورخيصة"
+      ]
+    },
+    {
+      "id": "28",
+      "brand": "Haojin",
+      "brandAr": "هوجن",
+      "model": "Dakar 150",
+      "slug": "haojin-dakar-150",
+      "origin": "China",
+      "originAr": "الصين",
+      "category": "Street",
+      "categoryAr": "ستريت",
+      "year": 2025,
+      "price": 72000,
+      "currency": "EGP",
+      "rating": 4,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "value"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Haojin_KM_125_2008_%288988028285%29.jpg/960px-Haojin_KM_125_2008_%288988028285%29.jpg",
+      "colors": [
+        {
+          "name": "Orange",
+          "nameAr": "برتقالي",
+          "hex": "#ea580c"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 150,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "12 hp @ 8000 rpm",
+        "torque": "12.5 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.2,
+        "startType": "Electric + Kick",
+        "brakesFront": "Drum",
+        "brakesRear": "Drum",
+        "topSpeed": 126,
+        "weight": 138,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "هوجن Dakar 150 موتوسيكل ستريت عملي بمحرك 150 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Haojin Dakar 150 is a practical street bike with a 150cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "قطع غيار متوفرة ورخيصة"
+      ]
+    },
+    {
+      "id": "29",
+      "brand": "Hojan",
+      "brandAr": "هوجان",
+      "model": "Speed 150",
+      "slug": "hojan-speed-150",
+      "origin": "China",
+      "originAr": "الصين",
+      "category": "Street",
+      "categoryAr": "ستريت",
+      "year": 2025,
+      "price": 61000,
+      "currency": "EGP",
+      "rating": 3.9,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "value"
+      ],
+      "image": "",
+      "colors": [
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "Blue",
+          "nameAr": "أزرق",
+          "hex": "#1d4ed8"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 150,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "12 hp @ 8000 rpm",
+        "torque": "12.5 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.2,
+        "startType": "Electric + Kick",
+        "brakesFront": "Drum",
+        "brakesRear": "Drum",
+        "topSpeed": 126,
+        "weight": 138,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "هوجان Speed 150 موتوسيكل ستريت عملي بمحرك 150 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Hojan Speed 150 is a practical street bike with a 150cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "قطع غيار متوفرة ورخيصة"
+      ]
+    },
+    {
+      "id": "30",
+      "brand": "Dayun",
+      "brandAr": "دايون",
+      "model": "DY150-39",
+      "slug": "dayun-dy150-39",
+      "origin": "China",
+      "originAr": "الصين",
+      "category": "Street",
+      "categoryAr": "ستريت",
+      "year": 2025,
+      "price": 59000,
+      "currency": "EGP",
+      "rating": 4,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "value"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Dayun_DY150ZH_in_Dalah.jpg/960px-Dayun_DY150ZH_in_Dalah.jpg",
+      "colors": [
+        {
+          "name": "Blue",
+          "nameAr": "أزرق",
+          "hex": "#1d4ed8"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 150,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "12 hp @ 8000 rpm",
+        "torque": "12.5 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.2,
+        "startType": "Electric + Kick",
+        "brakesFront": "Drum",
+        "brakesRear": "Drum",
+        "topSpeed": 126,
+        "weight": 138,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "دايون DY150-39 موتوسيكل ستريت عملي بمحرك 150 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Dayun DY150-39 is a practical street bike with a 150cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "قطع غيار متوفرة ورخيصة"
+      ]
+    },
+    {
+      "id": "31",
+      "brand": "Dayun",
+      "brandAr": "دايون",
+      "model": "Cruiser 200",
+      "slug": "dayun-cruiser-200",
+      "origin": "China",
+      "originAr": "الصين",
+      "category": "Cruiser",
+      "categoryAr": "كروزر",
+      "year": 2024,
+      "price": 96000,
+      "currency": "EGP",
+      "rating": 4,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "value"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Dayun_DY150ZH_in_Dalah.jpg/960px-Dayun_DY150ZH_in_Dalah.jpg",
+      "colors": [
+        {
+          "name": "Matte Black",
+          "nameAr": "أسود مطفي",
+          "hex": "#1f2937"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 200,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "16 hp @ 8000 rpm",
+        "torque": "16.6 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 16,
+        "oilCapacity": 1.5,
+        "startType": "Electric + Kick",
+        "brakesFront": "Drum",
+        "brakesRear": "Drum",
+        "topSpeed": 139,
+        "weight": 161,
+        "fuelConsumption": "46 km/L"
+      },
+      "description": {
+        "ar": "دايون Cruiser 200 موتوسيكل كروزر بإطلالة فخمة بمحرك 200 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Dayun Cruiser 200 is a stylish cruiser with a 200cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "قطع غيار متوفرة ورخيصة",
+        "تصميم كروزر فخم"
+      ]
+    },
+    {
+      "id": "32",
+      "brand": "Halawa",
+      "brandAr": "حلاوة",
+      "model": "Sphinx 150",
+      "slug": "halawa-sphinx-150",
+      "origin": "China",
+      "originAr": "الصين",
+      "category": "Street",
+      "categoryAr": "ستريت",
+      "year": 2025,
+      "price": 60000,
+      "currency": "EGP",
+      "rating": 3.9,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "value"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/USMC-080801-M-9999S-047.jpg/960px-USMC-080801-M-9999S-047.jpg",
+      "colors": [
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        },
+        {
+          "name": "Blue",
+          "nameAr": "أزرق",
+          "hex": "#1d4ed8"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 150,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "12 hp @ 8000 rpm",
+        "torque": "12.5 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.2,
+        "startType": "Electric + Kick",
+        "brakesFront": "Drum",
+        "brakesRear": "Drum",
+        "topSpeed": 126,
+        "weight": 138,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "حلاوة Sphinx 150 موتوسيكل ستريت عملي بمحرك 150 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Halawa Sphinx 150 is a practical street bike with a 150cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "قطع غيار متوفرة ورخيصة"
+      ]
+    },
+    {
+      "id": "33",
+      "brand": "Halawa",
+      "brandAr": "حلاوة",
+      "model": "Max 200",
+      "slug": "halawa-max-200",
+      "origin": "China",
+      "originAr": "الصين",
+      "category": "Street",
+      "categoryAr": "ستريت",
+      "year": 2024,
+      "price": 86000,
+      "currency": "EGP",
+      "rating": 3.9,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "value"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/USMC-080801-M-9999S-047.jpg/960px-USMC-080801-M-9999S-047.jpg",
+      "colors": [
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        },
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 200,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "16 hp @ 8000 rpm",
+        "torque": "16.6 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 13,
+        "oilCapacity": 1.5,
+        "startType": "Electric + Kick",
+        "brakesFront": "Drum",
+        "brakesRear": "Drum",
+        "topSpeed": 139,
+        "weight": 149,
+        "fuelConsumption": "46 km/L"
+      },
+      "description": {
+        "ar": "حلاوة Max 200 موتوسيكل ستريت عملي بمحرك 200 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Halawa Max 200 is a practical street bike with a 200cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "قطع غيار متوفرة ورخيصة"
+      ]
+    },
+    {
+      "id": "34",
+      "brand": "Honda",
+      "brandAr": "هوندا",
+      "model": "CG 125",
+      "slug": "honda-cg-125",
+      "origin": "Japan",
+      "originAr": "اليابان",
+      "category": "Street",
+      "categoryAr": "ستريت",
+      "year": 2024,
+      "price": 108000,
+      "currency": "EGP",
+      "rating": 4.7,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "premium"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Honda_CG_125_Sport_1970_%2814285526626%29.jpg/960px-Honda_CG_125_Sport_1970_%2814285526626%29.jpg",
+      "colors": [
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        },
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 125,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "10 hp @ 8000 rpm",
+        "torque": "10.4 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1,
+        "startType": "Electric",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 119,
+        "weight": 133,
+        "fuelConsumption": "51 km/L"
+      },
+      "description": {
+        "ar": "هوندا CG 125 موتوسيكل ستريت عملي بمحرك 125 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Honda CG 125 is a practical street bike with a 125cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين"
+      ]
+    },
+    {
+      "id": "35",
+      "brand": "Honda",
+      "brandAr": "هوندا",
+      "model": "CB150 Verza",
+      "slug": "honda-cb150-verza",
+      "origin": "Japan",
+      "originAr": "اليابان",
+      "category": "Street",
+      "categoryAr": "ستريت",
+      "year": 2024,
+      "price": 142000,
+      "currency": "EGP",
+      "rating": 4.8,
+      "inStock": true,
+      "featured": true,
+      "badges": [
+        "premium"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Hondaverza.jpg/960px-Hondaverza.jpg",
+      "colors": [
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        },
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 150,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "12 hp @ 8000 rpm",
+        "torque": "12.5 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.2,
+        "startType": "Electric",
+        "brakesFront": "Disc (ABS)",
+        "brakesRear": "Drum",
+        "topSpeed": 126,
+        "weight": 138,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "هوندا CB150 Verza موتوسيكل ستريت عملي بمحرك 150 سي سي وتبريد هوائي وفرامل ABS. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Honda CB150 Verza is a practical street bike with a 150cc air-cooled engine and ABS. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "فرامل ABS",
+        "موفر في البنزين"
+      ]
+    },
+    {
+      "id": "36",
+      "brand": "Honda",
+      "brandAr": "هوندا",
+      "model": "CBR150R",
+      "slug": "honda-cbr150r",
+      "origin": "Japan",
+      "originAr": "اليابان",
+      "category": "Sport",
+      "categoryAr": "سبور",
+      "year": 2025,
+      "price": 248000,
+      "currency": "EGP",
+      "rating": 4.9,
+      "inStock": false,
+      "featured": false,
+      "badges": [
+        "premium"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/2023_Honda_CBR150R_ABS.jpg/960px-2023_Honda_CBR150R_ABS.jpg",
+      "colors": [
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "Matte Black",
+          "nameAr": "أسود مطفي",
+          "hex": "#1f2937"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 149,
+        "engineType": "Single Cylinder, 4-Valve, Liquid Cooled",
+        "cylinders": 1,
+        "valves": 4,
+        "cooling": "Liquid",
+        "coolingAr": "تبريد مائي",
+        "power": "17 hp @ 9000 rpm",
+        "torque": "13.4 Nm @ 7000 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.1,
+        "startType": "Electric",
+        "brakesFront": "Disc",
+        "brakesRear": "Disc",
+        "topSpeed": 125,
+        "weight": 138,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "هوندا CBR150R موتوسيكل سبور رياضي بمحرك 149 سي سي وتبريد مائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Honda CBR150R is a sporty machine with a 149cc liquid-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "تبريد مائي",
+        "موفر في البنزين",
+        "تصميم رياضي"
+      ]
+    },
+    {
+      "id": "37",
+      "brand": "Yamaha",
+      "brandAr": "ياماها",
+      "model": "YBR125",
+      "slug": "yamaha-ybr125",
+      "origin": "Japan",
+      "originAr": "اليابان",
+      "category": "Street",
+      "categoryAr": "ستريت",
+      "year": 2024,
+      "price": 132000,
+      "currency": "EGP",
+      "rating": 4.7,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "premium"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Yamaha_YBR125_%28Fuel_Injection_-_EU_Spec%29.JPG/960px-Yamaha_YBR125_%28Fuel_Injection_-_EU_Spec%29.JPG",
+      "colors": [
+        {
+          "name": "Blue",
+          "nameAr": "أزرق",
+          "hex": "#1d4ed8"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 124,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "10 hp @ 8000 rpm",
+        "torque": "10.3 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1,
+        "startType": "Electric",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 118,
+        "weight": 132,
+        "fuelConsumption": "51 km/L"
+      },
+      "description": {
+        "ar": "ياماها YBR125 موتوسيكل ستريت عملي بمحرك 124 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Yamaha YBR125 is a practical street bike with a 124cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين"
+      ]
+    },
+    {
+      "id": "38",
+      "brand": "Yamaha",
+      "brandAr": "ياماها",
+      "model": "FZ-S FI",
+      "slug": "yamaha-fz-s-fi",
+      "origin": "Japan",
+      "originAr": "اليابان",
+      "category": "Naked Sport",
+      "categoryAr": "سبور نيكد",
+      "year": 2025,
+      "price": 182000,
+      "currency": "EGP",
+      "rating": 4.8,
+      "inStock": true,
+      "featured": true,
+      "badges": [
+        "new",
+        "premium"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Yamaha-byson-buche.jpg/960px-Yamaha-byson-buche.jpg",
+      "colors": [
+        {
+          "name": "Cyan",
+          "nameAr": "سماوي",
+          "hex": "#0891b2"
+        },
+        {
+          "name": "Matte Black",
+          "nameAr": "أسود مطفي",
+          "hex": "#1f2937"
+        },
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 149,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "12 hp @ 8000 rpm",
+        "torque": "12.4 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.1,
+        "startType": "Electric",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 125,
+        "weight": 138,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "ياماها FZ-S FI موتوسيكل سبور نيكد بتصميم رياضي بمحرك 149 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Yamaha FZ-S FI is a sporty naked bike with a 149cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "تصميم رياضي"
+      ]
+    },
+    {
+      "id": "39",
+      "brand": "Yamaha",
+      "brandAr": "ياماها",
+      "model": "R15 V4",
+      "slug": "yamaha-r15-v4",
+      "origin": "Japan",
+      "originAr": "اليابان",
+      "category": "Sport",
+      "categoryAr": "سبور",
+      "year": 2025,
+      "price": 258000,
+      "currency": "EGP",
+      "rating": 4.9,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "premium"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Yamaha_R15_v4_bike.jpg/960px-Yamaha_R15_v4_bike.jpg",
+      "colors": [
+        {
+          "name": "Blue",
+          "nameAr": "أزرق",
+          "hex": "#1d4ed8"
+        },
+        {
+          "name": "Matte Black",
+          "nameAr": "أسود مطفي",
+          "hex": "#1f2937"
+        },
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 155,
+        "engineType": "Single Cylinder, 4-Valve, Liquid Cooled",
+        "cylinders": 1,
+        "valves": 4,
+        "cooling": "Liquid",
+        "coolingAr": "تبريد مائي",
+        "power": "18 hp @ 9000 rpm",
+        "torque": "14 Nm @ 7000 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.2,
+        "startType": "Electric",
+        "brakesFront": "Disc (ABS)",
+        "brakesRear": "Disc",
+        "topSpeed": 127,
+        "weight": 139,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "ياماها R15 V4 موتوسيكل سبور رياضي بمحرك 155 سي سي وتبريد مائي وفرامل ABS. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Yamaha R15 V4 is a sporty machine with a 155cc liquid-cooled engine and ABS. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "تبريد مائي",
+        "فرامل ABS",
+        "موفر في البنزين"
+      ]
+    },
+    {
+      "id": "40",
+      "brand": "Vespa",
+      "brandAr": "فيسبا",
+      "model": "Primavera 150",
+      "slug": "vespa-primavera-150",
+      "origin": "Italy",
+      "originAr": "إيطاليا",
+      "category": "Scooter",
+      "categoryAr": "سكوتر",
+      "year": 2024,
+      "price": 218000,
+      "currency": "EGP",
+      "rating": 4.6,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "premium"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Piaggio_Vespa_Special_50cc_in_Arezzo.jpg/960px-Piaggio_Vespa_Special_50cc_in_Arezzo.jpg",
+      "colors": [
+        {
+          "name": "Beige",
+          "nameAr": "بيج",
+          "hex": "#d6c7a1"
+        },
+        {
+          "name": "Green",
+          "nameAr": "أخضر",
+          "hex": "#15803d"
+        },
+        {
+          "name": "Blue",
+          "nameAr": "أزرق",
+          "hex": "#1d4ed8"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 155,
+        "engineType": "Single Cylinder, 3-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 3,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "11 hp @ 7500 rpm",
+        "torque": "12.9 Nm @ 5500 rpm",
+        "transmission": "Automatic (CVT)",
+        "fuelTank": 5.5,
+        "oilCapacity": 1.2,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Disc",
+        "topSpeed": 127,
+        "weight": 139,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "فيسبا Primavera 150 سكوتر أوتوماتيك مريح وعملي بمحرك 155 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Vespa Primavera 150 is a comfortable automatic scooter with a 155cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "أوتوماتيك بالكامل",
+        "جودة عالية"
+      ]
+    },
+    {
+      "id": "41",
+      "brand": "Vespa",
+      "brandAr": "فيسبا",
+      "model": "Sprint 150",
+      "slug": "vespa-sprint-150",
+      "origin": "Italy",
+      "originAr": "إيطاليا",
+      "category": "Scooter",
+      "categoryAr": "سكوتر",
+      "year": 2024,
+      "price": 228000,
+      "currency": "EGP",
+      "rating": 4.6,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "premium"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/1966_Vespa_150_Sprint_Jordi_Barbany_a.jpg/960px-1966_Vespa_150_Sprint_Jordi_Barbany_a.jpg",
+      "colors": [
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "White",
+          "nameAr": "أبيض",
+          "hex": "#e5e7eb"
+        },
+        {
+          "name": "Matte Black",
+          "nameAr": "أسود مطفي",
+          "hex": "#1f2937"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 155,
+        "engineType": "Single Cylinder, 3-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 3,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "11 hp @ 7500 rpm",
+        "torque": "12.9 Nm @ 5500 rpm",
+        "transmission": "Automatic (CVT)",
+        "fuelTank": 5.5,
+        "oilCapacity": 1.2,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Disc",
+        "topSpeed": 127,
+        "weight": 139,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "فيسبا Sprint 150 سكوتر أوتوماتيك مريح وعملي بمحرك 155 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Vespa Sprint 150 is a comfortable automatic scooter with a 155cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "أوتوماتيك بالكامل",
+        "جودة عالية"
+      ]
+    },
+    {
+      "id": "42",
+      "brand": "UM",
+      "brandAr": "يو إم",
+      "model": "Renegade Commando 125",
+      "slug": "um-renegade-commando-125",
+      "origin": "China",
+      "originAr": "الصين",
+      "category": "Cruiser",
+      "categoryAr": "كروزر",
+      "year": 2024,
+      "price": 106000,
+      "currency": "EGP",
+      "rating": 4.1,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "value"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/UM_Riverdale_2025.jpg/960px-UM_Riverdale_2025.jpg",
+      "colors": [
+        {
+          "name": "Green",
+          "nameAr": "أخضر",
+          "hex": "#15803d"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 125,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "10 hp @ 8000 rpm",
+        "torque": "10.4 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 14,
+        "oilCapacity": 1,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 119,
+        "weight": 145,
+        "fuelConsumption": "51 km/L"
+      },
+      "description": {
+        "ar": "يو إم Renegade Commando 125 موتوسيكل كروزر بإطلالة فخمة بمحرك 125 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The UM Renegade Commando 125 is a stylish cruiser with a 125cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "تصميم كروزر فخم"
+      ]
+    },
+    {
+      "id": "43",
+      "brand": "Lifan",
+      "brandAr": "ليفان",
+      "model": "KP150",
+      "slug": "lifan-kp150",
+      "origin": "China",
+      "originAr": "الصين",
+      "category": "Naked Sport",
+      "categoryAr": "سبور نيكد",
+      "year": 2024,
+      "price": 85000,
+      "currency": "EGP",
+      "rating": 4,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "value"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Lifan_E4.jpg/960px-Lifan_E4.jpg",
+      "colors": [
+        {
+          "name": "Orange",
+          "nameAr": "برتقالي",
+          "hex": "#ea580c"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 149,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "12 hp @ 8000 rpm",
+        "torque": "12.4 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.1,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 125,
+        "weight": 138,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "ليفان KP150 موتوسيكل سبور نيكد بتصميم رياضي بمحرك 149 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Lifan KP150 is a sporty naked bike with a 149cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "قطع غيار متوفرة ورخيصة",
+        "تصميم رياضي"
+      ]
+    },
+    {
+      "id": "44",
+      "brand": "Loncin",
+      "brandAr": "لونسين",
+      "model": "CR1 150",
+      "slug": "loncin-cr1-150",
+      "origin": "China",
+      "originAr": "الصين",
+      "category": "Street",
+      "categoryAr": "ستريت",
+      "year": 2024,
+      "price": 78000,
+      "currency": "EGP",
+      "rating": 3.9,
+      "inStock": true,
+      "featured": false,
+      "badges": [
+        "value"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Loncin_Voge_Brivido_300R.jpg/960px-Loncin_Voge_Brivido_300R.jpg",
+      "colors": [
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 150,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "12 hp @ 8000 rpm",
+        "torque": "12.5 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.2,
+        "startType": "Electric + Kick",
+        "brakesFront": "Drum",
+        "brakesRear": "Drum",
+        "topSpeed": 126,
+        "weight": 138,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "لونسين CR1 150 موتوسيكل ستريت عملي بمحرك 150 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Loncin CR1 150 is a practical street bike with a 150cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "قطع غيار متوفرة ورخيصة"
+      ]
+    },
+    {
+      "id": "45",
+      "brand": "Hero",
+      "brandAr": "هيرو",
+      "model": "Hunk 150",
+      "slug": "hero-hunk-150",
+      "origin": "India",
+      "originAr": "الهند",
+      "category": "Naked Sport",
+      "categoryAr": "سبور نيكد",
+      "year": 2024,
+      "price": 112000,
+      "currency": "EGP",
+      "rating": 4.4,
+      "inStock": true,
+      "featured": false,
+      "badges": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Hero_Honda_Passion_motorcycle.jpg/960px-Hero_Honda_Passion_motorcycle.jpg",
+      "colors": [
+        {
+          "name": "Red",
+          "nameAr": "أحمر",
+          "hex": "#dc2626"
+        },
+        {
+          "name": "Black",
+          "nameAr": "أسود",
+          "hex": "#111827"
+        },
+        {
+          "name": "Blue",
+          "nameAr": "أزرق",
+          "hex": "#1d4ed8"
+        }
+      ],
+      "specs": {
+        "engineCapacity": 149,
+        "engineType": "Single Cylinder, 2-Valve, Air Cooled",
+        "cylinders": 1,
+        "valves": 2,
+        "cooling": "Air",
+        "coolingAr": "تبريد هوائي",
+        "power": "12 hp @ 8000 rpm",
+        "torque": "12.4 Nm @ 5500 rpm",
+        "transmission": "5-Speed Manual",
+        "fuelTank": 12,
+        "oilCapacity": 1.1,
+        "startType": "Electric + Kick",
+        "brakesFront": "Disc",
+        "brakesRear": "Drum",
+        "topSpeed": 125,
+        "weight": 138,
+        "fuelConsumption": "49 km/L"
+      },
+      "description": {
+        "ar": "هيرو Hunk 150 موتوسيكل سبور نيكد بتصميم رياضي بمحرك 149 سي سي وتبريد هوائي. اقتصادي جداً في استهلاك البنزين وصيانته بسيطة.",
+        "en": "The Hero Hunk 150 is a sporty naked bike with a 149cc air-cooled engine. Very fuel-efficient with simple, cheap maintenance."
+      },
+      "highlights": [
+        "موفر في البنزين",
+        "تصميم رياضي"
+      ]
+    }
+  ],
+  "accessories": [
+    {
+      "id": "1",
+      "name": "Half Helmet",
+      "nameAr": "خوذة نص",
+      "slug": "generic-half-helmet",
+      "category": "Helmets",
+      "categoryAr": "خوذ",
+      "brand": "Generic",
+      "price": 650,
+      "currency": "EGP",
+      "rating": 4,
+      "inStock": true,
+      "featured": true,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Full-Face_Helmet_9274.jpg/960px-Full-Face_Helmet_9274.jpg",
+      "description": {
+        "ar": "خوذة نص — حماية وأمان أثناء القيادة بمعايير عالية.",
+        "en": "Half Helmet — High-standard protection and safety while riding."
+      }
+    },
+    {
+      "id": "2",
+      "name": "Full Face Helmet",
+      "nameAr": "خوذة كاملة (فل فيس)",
+      "slug": "mt-full-face-helmet",
+      "category": "Helmets",
+      "categoryAr": "خوذ",
+      "brand": "MT",
+      "price": 1900,
+      "currency": "EGP",
+      "rating": 4.5,
+      "inStock": true,
+      "featured": true,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Full-Face_Helmet_9274.jpg/960px-Full-Face_Helmet_9274.jpg",
+      "description": {
+        "ar": "خوذة كاملة (فل فيس) — حماية وأمان أثناء القيادة بمعايير عالية.",
+        "en": "Full Face Helmet — High-standard protection and safety while riding."
+      }
+    },
+    {
+      "id": "3",
+      "name": "Modular Helmet",
+      "nameAr": "خوذة مودولار (فليب)",
+      "slug": "ls2-modular-helmet",
+      "category": "Helmets",
+      "categoryAr": "خوذ",
+      "brand": "LS2",
+      "price": 3200,
+      "currency": "EGP",
+      "rating": 4.6,
+      "inStock": true,
+      "featured": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Full-Face_Helmet_9274.jpg/960px-Full-Face_Helmet_9274.jpg",
+      "description": {
+        "ar": "خوذة مودولار (فليب) — حماية وأمان أثناء القيادة بمعايير عالية.",
+        "en": "Modular Helmet — High-standard protection and safety while riding."
+      }
+    },
+    {
+      "id": "4",
+      "name": "AGV Premium Helmet",
+      "nameAr": "خوذة AGV بريميوم",
+      "slug": "agv-agv-premium-helmet",
+      "category": "Helmets",
+      "categoryAr": "خوذ",
+      "brand": "AGV",
+      "price": 6500,
+      "currency": "EGP",
+      "rating": 4.8,
+      "inStock": true,
+      "featured": true,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Full-Face_Helmet_9274.jpg/960px-Full-Face_Helmet_9274.jpg",
+      "description": {
+        "ar": "خوذة AGV بريميوم — حماية وأمان أثناء القيادة بمعايير عالية.",
+        "en": "AGV Premium Helmet — High-standard protection and safety while riding."
+      }
+    },
+    {
+      "id": "5",
+      "name": "Off-Road Helmet",
+      "nameAr": "خوذة أوف-رود",
+      "slug": "fox-off-road-helmet",
+      "category": "Helmets",
+      "categoryAr": "خوذ",
+      "brand": "Fox",
+      "price": 2400,
+      "currency": "EGP",
+      "rating": 4.4,
+      "inStock": true,
+      "featured": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Full-Face_Helmet_9274.jpg/960px-Full-Face_Helmet_9274.jpg",
+      "description": {
+        "ar": "خوذة أوف-رود — حماية وأمان أثناء القيادة بمعايير عالية.",
+        "en": "Off-Road Helmet — High-standard protection and safety while riding."
+      }
+    },
+    {
+      "id": "6",
+      "name": "Summer Gloves",
+      "nameAr": "جوانتي صيفي",
+      "slug": "pro-biker-summer-gloves",
+      "category": "Gloves",
+      "categoryAr": "جوانتي",
+      "brand": "Pro-Biker",
+      "price": 280,
+      "currency": "EGP",
+      "rating": 4.1,
+      "inStock": true,
+      "featured": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/MotorcycleRacingGlove.jpg/960px-MotorcycleRacingGlove.jpg",
+      "description": {
+        "ar": "جوانتي صيفي — راحة وقبضة وحماية لإيدك أثناء الركوب.",
+        "en": "Summer Gloves — Comfort, grip and protection for your hands."
+      }
+    },
+    {
+      "id": "7",
+      "name": "Leather Gloves",
+      "nameAr": "جوانتي جلد",
+      "slug": "alpinestars-leather-gloves",
+      "category": "Gloves",
+      "categoryAr": "جوانتي",
+      "brand": "Alpinestars",
+      "price": 680,
+      "currency": "EGP",
+      "rating": 4.5,
+      "inStock": true,
+      "featured": true,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/MotorcycleRacingGlove.jpg/960px-MotorcycleRacingGlove.jpg",
+      "description": {
+        "ar": "جوانتي جلد — راحة وقبضة وحماية لإيدك أثناء الركوب.",
+        "en": "Leather Gloves — Comfort, grip and protection for your hands."
+      }
+    },
+    {
+      "id": "8",
+      "name": "Winter Gloves",
+      "nameAr": "جوانتي شتوي مبطّن",
+      "slug": "scoyco-winter-gloves",
+      "category": "Gloves",
+      "categoryAr": "جوانتي",
+      "brand": "Scoyco",
+      "price": 480,
+      "currency": "EGP",
+      "rating": 4.2,
+      "inStock": true,
+      "featured": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/MotorcycleRacingGlove.jpg/960px-MotorcycleRacingGlove.jpg",
+      "description": {
+        "ar": "جوانتي شتوي مبطّن — راحة وقبضة وحماية لإيدك أثناء الركوب.",
+        "en": "Winter Gloves — Comfort, grip and protection for your hands."
+      }
+    },
+    {
+      "id": "9",
+      "name": "Touch Gloves",
+      "nameAr": "جوانتي تاتش (للموبايل)",
+      "slug": "pro-biker-touch-gloves",
+      "category": "Gloves",
+      "categoryAr": "جوانتي",
+      "brand": "Pro-Biker",
+      "price": 350,
+      "currency": "EGP",
+      "rating": 4,
+      "inStock": true,
+      "featured": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/MotorcycleRacingGlove.jpg/960px-MotorcycleRacingGlove.jpg",
+      "description": {
+        "ar": "جوانتي تاتش (للموبايل) — راحة وقبضة وحماية لإيدك أثناء الركوب.",
+        "en": "Touch Gloves — Comfort, grip and protection for your hands."
+      }
+    },
+    {
+      "id": "10",
+      "name": "Round Mirrors (pair)",
+      "nameAr": "مرايات دائري (طقم)",
+      "slug": "generic-round-mirrors-pair",
+      "category": "Mirrors",
+      "categoryAr": "مرايات",
+      "brand": "Generic",
+      "price": 180,
+      "currency": "EGP",
+      "rating": 4,
+      "inStock": true,
+      "featured": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Motorcycle_Row_RSide_Lake_Mirror_Cassic_16Oct2010_%2814690588488%29.jpg",
+      "description": {
+        "ar": "مرايات دائري (طقم) — رؤية خلفية أوضح وشكل أنيق.",
+        "en": "Round Mirrors (pair) — Clearer rear visibility with a clean look."
+      }
+    },
+    {
+      "id": "11",
+      "name": "Bar-End Mirrors",
+      "nameAr": "مرايات بار-إند",
+      "slug": "cnc-bar-end-mirrors",
+      "category": "Mirrors",
+      "categoryAr": "مرايات",
+      "brand": "CNC",
+      "price": 350,
+      "currency": "EGP",
+      "rating": 4.3,
+      "inStock": true,
+      "featured": true,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Motorcycle_Row_RSide_Lake_Mirror_Cassic_16Oct2010_%2814690588488%29.jpg",
+      "description": {
+        "ar": "مرايات بار-إند — رؤية خلفية أوضح وشكل أنيق.",
+        "en": "Bar-End Mirrors — Clearer rear visibility with a clean look."
+      }
+    },
+    {
+      "id": "12",
+      "name": "Chrome Mirrors",
+      "nameAr": "مرايات كروم",
+      "slug": "generic-chrome-mirrors",
+      "category": "Mirrors",
+      "categoryAr": "مرايات",
+      "brand": "Generic",
+      "price": 260,
+      "currency": "EGP",
+      "rating": 4.1,
+      "inStock": true,
+      "featured": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Motorcycle_Row_RSide_Lake_Mirror_Cassic_16Oct2010_%2814690588488%29.jpg",
+      "description": {
+        "ar": "مرايات كروم — رؤية خلفية أوضح وشكل أنيق.",
+        "en": "Chrome Mirrors — Clearer rear visibility with a clean look."
+      }
+    },
+    {
+      "id": "13",
+      "name": "Stainless Exhaust",
+      "nameAr": "شكمان ستانلس",
+      "slug": "generic-stainless-exhaust",
+      "category": "Exhausts",
+      "categoryAr": "شكمانات",
+      "brand": "Generic",
+      "price": 950,
+      "currency": "EGP",
+      "rating": 4.1,
+      "inStock": true,
+      "featured": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Exhaust_pipe.jpg/960px-Exhaust_pipe.jpg",
+      "description": {
+        "ar": "شكمان ستانلس — صوت وأداء أفضل وشكل رياضي.",
+        "en": "Stainless Exhaust — Better sound, performance and a sporty look."
+      }
+    },
+    {
+      "id": "14",
+      "name": "Akrapovic Replica",
+      "nameAr": "شكمان أكرابوفيتش (ريبليكا)",
+      "slug": "replica-akrapovic-replica",
+      "category": "Exhausts",
+      "categoryAr": "شكمانات",
+      "brand": "Replica",
+      "price": 1800,
+      "currency": "EGP",
+      "rating": 4.4,
+      "inStock": true,
+      "featured": true,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Exhaust_pipe.jpg/960px-Exhaust_pipe.jpg",
+      "description": {
+        "ar": "شكمان أكرابوفيتش (ريبليكا) — صوت وأداء أفضل وشكل رياضي.",
+        "en": "Akrapovic Replica — Better sound, performance and a sporty look."
+      }
+    },
+    {
+      "id": "15",
+      "name": "Yoshimura Exhaust",
+      "nameAr": "شكمان ياشيمورا",
+      "slug": "yoshimura-yoshimura-exhaust",
+      "category": "Exhausts",
+      "categoryAr": "شكمانات",
+      "brand": "Yoshimura",
+      "price": 2700,
+      "currency": "EGP",
+      "rating": 4.6,
+      "inStock": true,
+      "featured": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Exhaust_pipe.jpg/960px-Exhaust_pipe.jpg",
+      "description": {
+        "ar": "شكمان ياشيمورا — صوت وأداء أفضل وشكل رياضي.",
+        "en": "Yoshimura Exhaust — Better sound, performance and a sporty look."
+      }
+    },
+    {
+      "id": "16",
+      "name": "Chain & Sprocket Kit",
+      "nameAr": "جنزير وترس (طقم)",
+      "slug": "did-chain-sprocket-kit",
+      "category": "Parts",
+      "categoryAr": "قطع غيار",
+      "brand": "DID",
+      "price": 780,
+      "currency": "EGP",
+      "rating": 4.3,
+      "inStock": true,
+      "featured": true,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Royal_Enfield_Crusader_Cassington_rear_hub_left.jpg/960px-Royal_Enfield_Crusader_Cassington_rear_hub_left.jpg",
+      "description": {
+        "ar": "جنزير وترس (طقم) — قطعة غيار أصلية بجودة عالية وضمان.",
+        "en": "Chain & Sprocket Kit — Genuine, high-quality spare part with warranty."
+      }
+    },
+    {
+      "id": "17",
+      "name": "Front Brake Pads",
+      "nameAr": "تيل فرامل أمامي",
+      "slug": "generic-front-brake-pads",
+      "category": "Parts",
+      "categoryAr": "قطع غيار",
+      "brand": "Generic",
+      "price": 220,
+      "currency": "EGP",
+      "rating": 4,
+      "inStock": true,
+      "featured": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Brembo_motorcycle_brake.jpg/960px-Brembo_motorcycle_brake.jpg",
+      "description": {
+        "ar": "تيل فرامل أمامي — قطعة غيار أصلية بجودة عالية وضمان.",
+        "en": "Front Brake Pads — Genuine, high-quality spare part with warranty."
+      }
+    },
+    {
+      "id": "18",
+      "name": "NGK Spark Plug",
+      "nameAr": "بوجيه NGK",
+      "slug": "ngk-ngk-spark-plug",
+      "category": "Parts",
+      "categoryAr": "قطع غيار",
+      "brand": "NGK",
+      "price": 130,
+      "currency": "EGP",
+      "rating": 4.6,
+      "inStock": true,
+      "featured": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Spark_plug_2.jpg/960px-Spark_plug_2.jpg",
+      "description": {
+        "ar": "بوجيه NGK — قطعة غيار أصلية بجودة عالية وضمان.",
+        "en": "NGK Spark Plug — Genuine, high-quality spare part with warranty."
+      }
+    },
+    {
+      "id": "19",
+      "name": "Oil Filter",
+      "nameAr": "فلتر زيت",
+      "slug": "generic-oil-filter",
+      "category": "Parts",
+      "categoryAr": "قطع غيار",
+      "brand": "Generic",
+      "price": 90,
+      "currency": "EGP",
+      "rating": 4.1,
+      "inStock": true,
+      "featured": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Engine_oil_filter_cutaway.JPG/960px-Engine_oil_filter_cutaway.JPG",
+      "description": {
+        "ar": "فلتر زيت — قطعة غيار أصلية بجودة عالية وضمان.",
+        "en": "Oil Filter — Genuine, high-quality spare part with warranty."
+      }
+    },
+    {
+      "id": "20",
+      "name": "Air Filter",
+      "nameAr": "فلتر هواء",
+      "slug": "generic-air-filter",
+      "category": "Parts",
+      "categoryAr": "قطع غيار",
+      "brand": "Generic",
+      "price": 160,
+      "currency": "EGP",
+      "rating": 4.1,
+      "inStock": true,
+      "featured": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Cool-Air-intake.jpg/960px-Cool-Air-intake.jpg",
+      "description": {
+        "ar": "فلتر هواء — قطعة غيار أصلية بجودة عالية وضمان.",
+        "en": "Air Filter — Genuine, high-quality spare part with warranty."
+      }
+    },
+    {
+      "id": "21",
+      "name": "Battery 7Ah",
+      "nameAr": "بطارية 7 أمبير",
+      "slug": "bosch-battery-7ah",
+      "category": "Parts",
+      "categoryAr": "قطع غيار",
+      "brand": "Bosch",
+      "price": 650,
+      "currency": "EGP",
+      "rating": 4.4,
+      "inStock": true,
+      "featured": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/996R_FIAMM_battery.jpg/960px-996R_FIAMM_battery.jpg",
+      "description": {
+        "ar": "بطارية 7 أمبير — قطعة غيار أصلية بجودة عالية وضمان.",
+        "en": "Battery 7Ah — Genuine, high-quality spare part with warranty."
+      }
+    },
+    {
+      "id": "22",
+      "name": "Engine Oil 1L (10W-40)",
+      "nameAr": "زيت محرك 1 لتر",
+      "slug": "motul-engine-oil-1l-10w-40",
+      "category": "Parts",
+      "categoryAr": "قطع غيار",
+      "brand": "Motul",
+      "price": 280,
+      "currency": "EGP",
+      "rating": 4.7,
+      "inStock": true,
+      "featured": true,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Motor_oil_bottles_variousbrands.jpg/960px-Motor_oil_bottles_variousbrands.jpg",
+      "description": {
+        "ar": "زيت محرك 1 لتر — قطعة غيار أصلية بجودة عالية وضمان.",
+        "en": "Engine Oil 1L (10W-40) — Genuine, high-quality spare part with warranty."
+      }
+    },
+    {
+      "id": "23",
+      "name": "Brake & Clutch Levers",
+      "nameAr": "مساكي فرامل وكلتش",
+      "slug": "cnc-brake-clutch-levers",
+      "category": "Parts",
+      "categoryAr": "قطع غيار",
+      "brand": "CNC",
+      "price": 320,
+      "currency": "EGP",
+      "rating": 4.2,
+      "inStock": true,
+      "featured": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Brembo_motorcycle_brake.jpg/960px-Brembo_motorcycle_brake.jpg",
+      "description": {
+        "ar": "مساكي فرامل وكلتش — قطعة غيار أصلية بجودة عالية وضمان.",
+        "en": "Brake & Clutch Levers — Genuine, high-quality spare part with warranty."
+      }
+    },
+    {
+      "id": "24",
+      "name": "Handle Grips",
+      "nameAr": "مقابض (جريب)",
+      "slug": "generic-handle-grips",
+      "category": "Parts",
+      "categoryAr": "قطع غيار",
+      "brand": "Generic",
+      "price": 190,
+      "currency": "EGP",
+      "rating": 4,
+      "inStock": true,
+      "featured": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Side_car_motorbike_%22Ural%22_%2847562824862%29.jpg/960px-Side_car_motorbike_%22Ural%22_%2847562824862%29.jpg",
+      "description": {
+        "ar": "مقابض (جريب) — قطعة غيار أصلية بجودة عالية وضمان.",
+        "en": "Handle Grips — Genuine, high-quality spare part with warranty."
+      }
+    },
+    {
+      "id": "25",
+      "name": "Front Tire 90/90-18",
+      "nameAr": "كاوتش أمامي 90/90-18",
+      "slug": "pirelli-front-tire-90-90-18",
+      "category": "Tires",
+      "categoryAr": "كاوتش",
+      "brand": "Pirelli",
+      "price": 750,
+      "currency": "EGP",
+      "rating": 4.5,
+      "inStock": true,
+      "featured": false,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Motorcycle_tyre_stack.jpg/960px-Motorcycle_tyre_stack.jpg",
+      "description": {
+        "ar": "كاوتش أمامي 90/90-18 — ثبات وأمان على الطريق في كل الظروف.",
+        "en": "Front Tire 90/90-18 — Stability and safety on the road in all conditions."
+      }
+    },
+    {
+      "id": "26",
+      "name": "Rear Tire 110/90-18",
+      "nameAr": "كاوتش خلفي 110/90-18",
+      "slug": "pirelli-rear-tire-110-90-18",
+      "category": "Tires",
+      "categoryAr": "كاوتش",
+      "brand": "Pirelli",
+      "price": 980,
+      "currency": "EGP",
+      "rating": 4.5,
+      "inStock": true,
+      "featured": true,
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Motorcycle_tyre_stack.jpg/960px-Motorcycle_tyre_stack.jpg",
+      "description": {
+        "ar": "كاوتش خلفي 110/90-18 — ثبات وأمان على الطريق في كل الظروف.",
+        "en": "Rear Tire 110/90-18 — Stability and safety on the road in all conditions."
+      }
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "name": "Demo User",
+      "email": "demo@mofta7.com",
+      "phone": "01000000000",
+      "password": "$2a$10$6PDtOl5OUEkCEO4hdgXnaO0u.2oH7fUti1yYxjkBAvH0NuQU3mo/y",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "orders": [],
+  "accessoryOrders": []
+}
